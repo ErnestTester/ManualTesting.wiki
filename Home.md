@@ -1,1 +1,1 @@
-Welcome to the ManualTesting wiki!
+**Welcome to the ManualTesting wiki!**
